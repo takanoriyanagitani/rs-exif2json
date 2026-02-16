@@ -3,7 +3,16 @@ name = "rs-exif2json"
 version = "0.1.0"
 edition = "2024"
 
+description = "Converts the exif info to json lines."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-exif2json"
+homepage = "https://github.com/takanoriyanagitani/rs-exif2json"
+documentation = "https://docs.rs/rs-exif2json/latest"
+keywords = ["exif", "wasi", "json", "jsonl"]
+
 exclude = [
+    "rs-exif2json.wasm",
+    "opt.wasm",
 ]
 
 [lints.rust]
